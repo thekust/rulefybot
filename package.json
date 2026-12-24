@@ -1,0 +1,9 @@
+{
+  "name": "rulefybot",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:website": "bun --cwd apps/website dev",
+    "build:website": "bun --cwd apps/website build"
+  }
+}
