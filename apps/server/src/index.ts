@@ -3,7 +3,7 @@ import { startBot } from "./bot";
 
 export function main() {
   console.log("Starting server...");
-  const server = startServer();
+  startServer();
 
   console.log("Starting bot...");
   startBot()
