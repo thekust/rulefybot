@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev:server": "bun --cwd apps/server dev",
-    "dev:website": "bun --cwd apps/website dev"
+    "dev:website": "bun --cwd apps/website dev",
+    "start:server": "bun --cwd apps/server start"
   },
   "dependencies": {
     "typescript": "^7.1.2"
